@@ -9,7 +9,7 @@
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 
 <img src="assets/magnexis-quantum-logo.png" alt="Magnexis Quantum program emblem" width="120">
@@ -27,7 +27,7 @@ This repository is the public information site for the program. It is designed f
 
 ## License
 
-This repository is proprietary and all rights are reserved. See [LICENSE](LICENSE) for the terms and contact [matthewlooney5@gmail.com](mailto:matthewlooney5@gmail.com) for written permission or licensing inquiries.
+This software is available under the MIT License. See [LICENSE](LICENSE) for the terms and contact [matthewlooney5@gmail.com](mailto:matthewlooney5@gmail.com) for licensing inquiries.
 
 ## Request manufacturer material access
 
